@@ -156,7 +156,7 @@ This deals with a project's support for Python versions and upstream Scientific 
 
 ### License
 
-Projects need to have permissive licenses for open source scientific software (see specific recommendations in the [PyHC standards, point 5](https://github.com/heliophysicsPy/standards/blob/main/standards.md).
+Projects must provide a license and should use the BSD 3-clause, Apache 2.0, or MIT licenses, per [PHEP 6](https://doi.org/10.5281/zenodo.23965196). Projects at the bronze tier or above must use an [OSI-approved open source license](https://opensource.org/licenses), and projects at the gold tier must use one of the three recommended licenses or document their special licensing needs as PHEP 6 describes. See the [PyHC Community Standards, point 5](https://github.com/heliophysicsPy/standards/blob/main/standards.md).
 
 <table>
 <tr>
@@ -165,10 +165,10 @@ Projects need to have permissive licenses for open source scientific software (s
 </tr>
 <tr>
 <td><img src="https://img.shields.io/badge/Partially%20met-orange.svg" alt="Partially met"></td>
-<td>Project has a license, but it does not conform with open source scientific software.</td>
+<td>Project has a license, but it is not an OSI-approved open source license.</td>
 </tr>
 <tr>
 <td><img src="https://img.shields.io/badge/Good-brightgreen.svg" alt="Green"></td>
-<td>Project has a permissive license for open source scientific software.</td>
+<td>Project has an OSI-approved open source license (the BSD 3-clause, Apache 2.0, or MIT license is recommended).</td>
 </tr>
 </table>
