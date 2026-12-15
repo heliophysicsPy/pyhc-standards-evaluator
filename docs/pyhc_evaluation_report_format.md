@@ -95,7 +95,7 @@ No \* = "shoulds"
 
 ### 1. Community ![Grade](Badge URL)
 
-[1-2 sentences explaining why this specific grade was assigned]
+[1-2 sentences explaining why this specific grade was assigned. See [PHEP 6](phep-0006.md) for the community standards and best practices; the best practices may inform "Suggested Improvements" but must not affect the grade.]
 
 - **Open Development**\*: ✅/⚠️/❌ [Is code publicly available and developed in the open?]
 - **Duplication**: ✅/⚠️/❌ [Does this duplicate existing functionality in the ecosystem?]
@@ -146,11 +146,11 @@ No \* = "shoulds"
 
 ### 6. License ![Grade](Badge URL)
 
-[1-2 sentences explaining the grade]
+[1-2 sentences explaining the grade. See [PHEP 6](phep-0006.md) for full policy details.]
 
 - **License Exists**\*: ✅/⚠️/❌ [Is a license file present?]
-- **License Type**: ✅/⚠️/❌ [Is it permissive (BSD, MIT) rather than copyleft (GPL)?]
-- **OSI Approved**: ✅/⚠️/❌ [Is it an OSI-approved license?]
+- **OSI Approved**\*: ✅/⚠️/❌ [Is it an OSI-approved open source license (required at the bronze tier or above, per PHEP 6)? A dual-licensed project passes if at least one of its licenses qualifies.]
+- **Recommended License**: ✅/⚠️/❌ [Is it the BSD 3-clause, Apache 2.0, or MIT license (per PHEP 6)? If not, note that gold-tier projects must use one of these or document their special licensing needs as PHEP 6 describes.]
 
 *(\* = "must")*
 ```
